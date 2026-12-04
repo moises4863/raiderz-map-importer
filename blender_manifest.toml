@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+id = "raiderz_map_importer"
+version = "1.5.2"
+name = "RaiderZ Maps and ELU/ANI"
+tagline = "Import RaiderZ zones, models and animations"
+maintainer = "Otakku"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Import-Export"]
+
+[permissions]
+files = "Read RaiderZ assets and write selected FBX files"
+
+
+
+
+
+
+
+
+
+
