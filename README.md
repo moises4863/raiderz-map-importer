@@ -1,5 +1,18 @@
 # RaiderZ Maps and ELU/ANI
 
+## English
+
+RaiderZ map importer for Blender 5.2 and later. It loads terrain, map objects, referenced ELU models and ANI animations, vegetation, and supported particle effects from your extracted RaiderZ data.
+
+1. Download `raiderz_map_importer-1.5.2.zip` from the [v1.5.2 release](https://github.com/moises4863/raiderz-map-importer/releases/tag/v1.5.2).
+2. In Blender, go to **Edit → Preferences → Add-ons → Install from Disk** and select the ZIP as downloaded.
+3. Use **File → Import → RaiderZ Map (.zone.xml)** and select a zone file. Set **RaiderZ Data Folder** to your extracted `Data` directory if Blender cannot detect it.
+4. For 3D trees, download and extract `RaiderZ_SpeedTree_FBX.zip`. Point **SpeedTree FBX Folder** at the folder containing the 150 FBX files.
+
+The importer was tested with 76 zone files. File availability depends on your local datadump. Check the **import report** in Blender’s Text Editor for missing resources in each zone. The bundled ELU and ANI readers are adapted from [Rahul Shekhawat’s Blender importer](https://github.com/rahulshekhawat/blender-elu-ani-importer). See [LICENSE](LICENSE) for the GPL terms.
+
+## Español
+
 Extensión de importación y exportación para Blender 5.2. Los lectores ELU y ANI están
 adaptados del proyecto GPL-3.0 de [Rahul Shekhawat](https://github.com/rahulshekhawat/blender-elu-ani-importer).
 Consulta `LICENSE` para las condiciones.
